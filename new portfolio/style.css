@@ -1,0 +1,595 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth;
+}
+:root {
+  --bgorange: red;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(115deg, #262525 70%, #ff004f);
+  /* background: linear-gradient(to right,#262525 70%, #04c337 30%); */
+  color: white;
+  /* Optional: Makes text readable on dark background */
+  font-family: Arial, sans-serif;
+}
+
+#header {
+  height: 100vh;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.container {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 10px 10%;
+}
+.header img {
+  width: 120%;
+  border-radius: 15px;
+  margin-top: 60px;
+  background: #262525;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+  padding-top: 1rem;
+}
+.logo {
+  width: 160px;
+  margin-left: -10rem;
+  font-size: 50px;
+}
+
+nav ul li {
+  display: inline-block; /* horizontallly align */
+  list-style: none;
+  margin: 10px 20px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  position: relative;
+}
+nav ul li a::after {
+  content: "";
+  width: 0%;
+  height: 3px;
+  background: #ff004f;
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  transition: 0.5s;
+}
+nav ul li a:hover::after {
+  width: 100%;
+}
+.header-text {
+  margin-top: 20%;
+  font-size: 40px;
+  margin-right: 20%;
+  padding: auto;
+}
+.header-text p {
+  margin-left: -30%;
+}
+.header-text h1 {
+  font-size: 34px;
+  margin-top: 5%;
+  margin-left: -30%;
+}
+.header-text h1 span {
+  color: #ff004f;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: baseline;
+  align-items: center;
+}
+
+.logo-text {
+  margin-bottom: 5rem;
+  font-size: 28px;
+}
+
+.hero-section {
+  .hero-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin: 4rem 1rem;
+    padding: 2rem 1rem;
+    text-align: center;
+    position: relative;
+  }
+}
+.faded-text {
+  user-select: none;
+  font-size: 5rem;
+  color: #525151;
+
+  bottom: -1%;
+  left: 3%;
+  font-weight: bold;
+  transition: all 3s;
+  position: absolute;
+}
+
+/* -- --------- ABOUT ------------- -- */
+#about {
+  padding: 80px 0;
+  color: #d4d5d5;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+}
+.about-col-1 {
+  flex-basis: 35%; /* width of column 35% */
+}
+.about-col-1 img {
+  width: 106%;
+  border-radius: 15px;
+  margin-top: 60px;
+  margin-right: 120px;
+  height: 430px;
+}
+.about-col-2 {
+  flex-basis: 60%; /* space between col1 & col2 5% */
+}
+.sub-title {
+  font-size: 60px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.tab-titles {
+  display: flex;
+  margin: 20px 0 40px;
+}
+.tab-links {
+  margin-right: 50px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+.tab-links::after {
+  content: "";
+  width: 0%;
+  height: 3px;
+  background: #fa2266;
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  transition: 0.5s;
+}
+.tab-links.active-links::after {
+  width: 50%;
+}
+
+.tab-contents ul li {
+  list-style: none;
+  margin: 10px 0;
+}
+.tab-contents ul li span {
+  color: #10c87e;
+  font-size: 14px;
+}
+.tab-contents {
+  display: none;
+}
+.tab-contents.active-tab {
+  display: block;
+}
+
+.design .circle {
+  aspect-ratio: 1;
+  position: absolute;
+  border-radius: 50%;
+  top: 50%;
+  left: 70%;
+  transform: translate(-50%, -50%);
+}
+
+/* ------- SERVICES --------- */
+#services {
+  padding: 60px 0;
+  margin-right: 150px;
+}
+.services-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 40px;
+  margin-top: 50px;
+}
+.services-list div {
+  background: #161616;
+  padding: 5px;
+  font-size: 13px;
+  font-weight: 300;
+  border-radius: 10px;
+  color: rgb(248, 239, 239);
+  margin-right: 40px;
+  border-radius: 10px;
+  transition: back-ground 0.5s, transform 0.5s;
+}
+.services-list div i {
+  font-size: 50px;
+  margin-bottom: 30px;
+}
+.services-list div h2 {
+  font-size: 30px;
+  font-weight: 15px;
+}
+.services-list div a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 12px;
+  margin-top: 20px;
+  display: inline-block;
+}
+.services-list div:hover {
+  background-color: #ff004f;
+  transform: translateY(-10px);
+}
+/* ------ PORTFOLIO(MY WORK) ------- */
+#portfolio {
+  padding: 60px 0;
+  margin-right: 150px;
+}
+.work-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-gap: 40px;
+  margin-top: 50px;
+}
+.work {
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.work img {
+  width: 550px;
+  border-radius: 10px;
+  display: block;
+  height: 400px;
+  transition: transform 0.5s;
+}
+.layer {
+  width: 100%;
+  height: 0%;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), #ff004f);
+  border-radius: 10px;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 0 40px;
+  text-align: center;
+  font-size: 14px;
+  transition: 0.5s;
+}
+.layer h3 {
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.layer a {
+  margin-top: 20px;
+  color: #ff004f;
+  text-decoration: none;
+  font-size: 18px;
+  line-height: 60px;
+  background: #fff;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  text-align: center;
+}
+
+.work:hover img {
+  transform: scale(1.1);
+}
+.work:hover .layer {
+  height: 100%;
+}
+.btn {
+  display: block;
+  margin: 50px auto;
+  width: fit-content;
+  border: 1px solid #ff004f;
+  padding: 14px 50px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #fff;
+  transition: back-ground 0.5s;
+}
+.btn:hover {
+  background: #ff004f;
+}
+
+/* ------- CONTACT --------- */
+#contact {
+  padding: 60px 0;
+  margin-right: 100px;
+}
+
+.contact-left {
+  flex-basis: 35%;
+}
+.contact-right {
+  flex-basis: 60%;
+}
+.contact-left p {
+  margin-top: 30px;
+}
+.contact-left p i {
+  margin-right: 15px;
+  color: #fe0051;
+  font-size: 25px;
+}
+.social-icons {
+  margin-top: 30px;
+}
+.social-icons a {
+  text-decoration: none;
+  font-size: 30px;
+  margin-right: 15px;
+  color: #ababab;
+  display: inline-block;
+  transform: transform 0.5s;
+}
+.social-icons a:hover {
+  color: #ff004f;
+  transform: translateY(-5px);
+}
+.btn.btn2 {
+  display: inline-block;
+  background: #ff004f;
+}
+.contact-right form {
+  width: 100%;
+}
+form input,
+form textarea {
+  width: 100%;
+  border: 0;
+  outline: none;
+  background: linear-gradient(rgba(0, 0, 0.5), #ff004f);
+  padding: 15px;
+  margin: 15px 0;
+  color: #eef4f0;
+  font-size: 18px;
+  border-radius: 6px;
+}
+form .btn2 {
+  padding: 14px 60px;
+  font-size: 18px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+.copyright {
+  width: 100%;
+  text-align: center;
+  padding: 25px 0;
+  background: linear-gradient(#262525 70%, #ff004f 30%);
+  font-weight: 300;
+  margin-top: 20px;
+}
+.copyright i {
+  color: red;
+}
+/* 
+-------- CSS FOR SMALL SCREEN -------- */
+
+nav .fas{
+  display: none;
+}
+
+@media only screen and (max-width: 768px) {
+  .container {
+    width: 100%;
+    padding: 0 5%;
+  }
+
+  nav ul {
+    position: fixed;
+    background: #ff004f;
+    top: 0;
+    right: -100%;
+    width: 200px;
+    height: 100vh;
+    padding-top: 50px;
+    flex-direction: column;
+    align-items: center;
+    transition: right 0.3s ease;
+    z-index: 10;
+  }
+
+  nav ul li {
+    display: block;
+    margin: 25px 0;
+  }
+
+  nav ul i.fa-times {
+    display: block;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  nav i.fa-bars {
+    display: block;
+    font-size: 25px;
+    cursor: pointer;
+  }
+
+  nav ul.show {
+    right: 0;
+  }
+
+  .logo {
+  width: 80px;
+  margin-left: 0.5rem;
+  font-size: 50px;
+}
+
+  .header-text {
+    margin-top: 30%;
+    text-align: center;
+    font-size: 20px;
+    background-image: url(images/Kanhapicnew.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    background-origin: border-box;
+    border-radius: 20px;
+    width: 100%;
+  
+  }
+
+  .header-text h1 {
+    margin-left: 0;
+    font-size: 28px;
+    margin-top: 70%;
+    color: #ff004f;
+  }
+
+  .header-text p {
+    margin-left: 0;
+    color: #262525;
+    margin-bottom: 50px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .about-col-1,
+  .about-col-2,
+  .contact-left,
+  .contact-right {
+    flex-basis: 100%;
+  }
+
+  .about-col-1 img {
+    width: 100%;
+    margin: 20px 0;
+    height: auto;
+  }
+
+  .services-list,
+  .work-list {
+    grid-template-columns: 1fr;
+    margin-right: 0;
+  }
+
+  .work img {
+    width: 100%;
+    height: auto;
+  }
+
+  .faded-text {
+    font-size: 2rem;
+    left: 10%;
+    bottom: 5%;
+  }
+  .copyright{
+  
+    margin-left: 1px;
+  }
+
+  .circle:nth-child(1),
+  .circle:nth-child(2) {
+    position: fixed;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 90%;
+    height: auto;
+    margin: 20px auto;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.circle:nth-child(1) {
+  background: linear-gradient(115deg, transparent 50%, #262525 50%);
+  width: 38rem;
+}
+
+@keyframes zoomInOut {
+  0% {
+    filter: grayscale(1);
+    transform: scale(1);
+    translate: -50% -50%;
+  }
+  50% {
+    transform: scale(1.05);
+    filter: grayscale(0);
+    translate: -50% -50%;
+  }
+  100% {
+    filter: grayscale(1);
+    transform: scale(1);
+    translate: -50% -50%;
+  }
+}
+
+.circle:nth-child(2) {
+  background-image: url("./images/Kanhapic.jpg");
+  background-size: cover;
+
+  height: 28rem;
+  border-radius: 50%;
+  filter: contrast(1);
+  animation: zoomInOut 4s ease-in-out infinite running;
+
+  /* animation: pulseRotate 6s ease-in-out infinite; */
+  background-size: cover;
+
+  background-repeat: no-repeat;
+  width: 30rem;
+  border: 1rem solid #fff;
+  box-shadow: 0 0 1rem #fff, inset 0 0 10px #fff, 0 0 1rem #ff004f,
+    inset 0 0 10px #ff004f, 0 0 2rem #ff004f, inset 0 0 2px #ff004f;
+  z-index: 1;
+}
